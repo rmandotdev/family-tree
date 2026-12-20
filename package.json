@@ -4,7 +4,6 @@
   "type": "module",
   "scripts": {
     "build": "vite build",
-    "deploy": "bun run --sequential build wrangler:deploy",
     "dev": "vite dev",
     "format": "biome check --write",
     "knip": "knip",
@@ -12,8 +11,7 @@
     "prepare": "svelte-kit sync",
     "preview": "vite preview",
     "test": "bun test --dots",
-    "test:watch": "bun test --watch",
-    "wrangler:deploy": "wrangler deploy"
+    "test:watch": "bun test --watch"
   },
   "overrides": {
     "@oxc-project/types": "0.156.0",
@@ -30,7 +28,6 @@
     "svelte": "5.57.3",
     "tailwindcss": "4.3.3",
     "typescript": "7.0.2",
-    "vite": "8.3.5",
-    "wrangler": "4.156.0"
+    "vite": "8.3.5"
   }
 }
